@@ -1,4 +1,5 @@
 import "../styles/hero.css";
+import ShareButton from "./ShareButton";
 
 function Hero() {
   return (
@@ -16,13 +17,14 @@ function Hero() {
         </p>
 
         <div className="hero-buttons">
-          <a href="#projects" className="hero-button primary">
-            Mina projekt
-          </a>
+        <a href="#projects" className="hero-button primary">
+        Mina projekt
+        </a>
+        <a href="/Teddy-Lindstrom-CV.pdf" className="hero-button secondary">
+        Ladda ner CV
+        </a>
 
-          <a href="/Teddy-Lindstrom-CV.pdf" className="hero-button secondary">
-            Ladda ner CV
-          </a>
+        <ShareButton />
         </div>
 
         <div className="hero-tech">
